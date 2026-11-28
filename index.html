@@ -38,15 +38,30 @@ li{display:flex;align-items:center;gap:14px;background:var(--card);border:1px so
 </header>
 <main>
   <ol id="list"></ol>
-  <p class="foot">Updated as of 20th November</p>
+  <p class="foot">Updated as of 28th November</p>
   <p class="foot" style="margin-top:6px">Tied scores share the same rank.</p>
 </main>
 <script>
 var SCORES=[
-  {name:"Malhar",points:10,group:"Young Learner"},
-  {name:"Ayana",points:10,group:"Young Learner"},
-  {name:"Asmita Kadam",points:10,group:"Young Learner"},
-  {name:"Rutvi Shah",points:10,group:"Young Adult"}
+  {name:"Malhar",points:30},
+  {name:"Ayana",points:30},
+  {name:"Paridhi",points:30},
+  {name:"Dhairya Mehta",points:30},
+  {name:"Advik",points:20},
+  {name:"Asmita Kadam",points:10},
+  {name:"Rutvi Shah",points:10},
+  {name:"Varun Chawda",points:10},
+  {name:"Reyaan Khan",points:10},
+  {name:"Av",points:10},
+  {name:"Tanushree Ambatwar",points:10},
+  {name:"Shashi Honrao",points:10},
+  {name:"Sushma",points:10},
+  {name:"Neel Shah",points:10},
+  {name:"Nisha Oswal",points:10},
+  {name:"Jessica",points:10},
+  {name:"JC",points:10},
+  {name:"Rutviii",points:10},
+  {name:"Avantikaa",points:10}
 ];
 (function(){
   var list=document.getElementById('list');
@@ -57,9 +72,7 @@ var SCORES=[
     var li=document.createElement('li');
     var r=document.createElement('span');r.className='rank';r.textContent=rank;
     var n=document.createElement('span');n.className='nm';n.textContent=p.name;
-    var g=document.createElement('span');g.className='cat'+(p.group==='Young Adult'?' adult':'');g.textContent=p.group;
-    n.append(document.createElement('br'),g);
-    var pt=document.createElement('span');pt.className='pts';
+        var pt=document.createElement('span');pt.className='pts';
     var b=document.createElement('b');b.textContent=p.points;
     var sm=document.createElement('small');sm.textContent='points';
     pt.append(b,sm);li.append(r,n,pt);list.append(li);
